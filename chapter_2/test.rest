@@ -1,0 +1,4 @@
+### TEST GET / WEBSITE
+
+Send Request
+GET http://localhost:3000
