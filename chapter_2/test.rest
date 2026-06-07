@@ -1,5 +1,6 @@
 ### TEST GET / WEBSITE
 
 Send Request
-GET http://localhost:3000
+GET http://localhost:8080
+
 
